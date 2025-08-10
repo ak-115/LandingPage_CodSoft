@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura - Creative Design Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="text-2xl font-bold font-poppins tracking-wider">AURA</div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-neutral-300 hover:text-white transition-colors duration-300">Services</a>
+                    <a href="#work" class="text-neutral-300 hover:text-white transition-colors duration-300">Work</a>
+                    <a href="#contact" class="text-neutral-300 hover:text-white transition-colors duration-300">Contact</a>
+                </nav>
+                <a href="#contact" class="hidden md:block bg-neutral-800 text-white py-2 px-5 rounded-full hover:bg-neutral-700 transition-colors duration-300">Get in Touch</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero-bg min-h-screen flex items-center justify-center text-center px-4 pt-20">
+            <div class="hero-glow"></div>
+            <div class="relative z-10">
+                <h1 class="font-poppins text-4xl md:text-7xl font-bold tracking-tight text-white leading-tight mb-6">
+                    Designing <span class="text-fuchsia-400">Experiences</span> That Captivate & Convert
+                </h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto text-neutral-300 mb-10">
+                    We are a creative studio that blends bold strategy with exceptional design to build digital products that people love to use.
+                </p>
+                <a href="#work" class="cta-button bg-fuchsia-500 text-white font-bold py-4 px-10 rounded-full text-lg">
+                    View Our Work
+                </a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 md:py-32">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="font-poppins text-3xl md:text-5xl font-bold text-white reveal">Our Expertise</h2>
+                    <p class="text-lg text-neutral-400 mt-4 max-w-2xl mx-auto reveal" style="transition-delay: 100ms;">From initial concept to final launch, we've got you covered.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card glass-card p-8 rounded-2xl text-center reveal" style="transition-delay: 200ms;">
+                        <div class="feature-icon text-fuchsia-400 text-5xl mb-6 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                        </div>
+                        <h3 class="font-poppins text-2xl font-semibold text-white mb-3">UI/UX Design</h3>
+                        <p class="text-neutral-400">Crafting intuitive and beautiful interfaces that are a joy to interact with.</p>
+                    </div>
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card glass-card p-8 rounded-2xl text-center reveal" style="transition-delay: 300ms;">
+                         <div class="feature-icon text-fuchsia-400 text-5xl mb-6 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" /></svg>
+                        </div>
+                        <h3 class="font-poppins text-2xl font-semibold text-white mb-3">Web Development</h3>
+                        <p class="text-neutral-400">Building fast, responsive, and scalable websites with modern technologies.</p>
+                    </div>
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card glass-card p-8 rounded-2xl text-center reveal" style="transition-delay: 400ms;">
+                         <div class="feature-icon text-fuchsia-400 text-5xl mb-6 transition-all duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-16 w-16 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" /></svg>
+                        </div>
+                        <h3 class="font-poppins text-2xl font-semibold text-white mb-3">Branding</h3>
+                        <p class="text-neutral-400">Creating memorable brand identities that tell a compelling story.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Showcase Section -->
+        <section id="work" class="py-20 md:py-32 bg-[#101010]">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="font-poppins text-3xl md:text-5xl font-bold text-white reveal">Selected Work</h2>
+                    <p class="text-lg text-neutral-400 mt-4 max-w-2xl mx-auto reveal" style="transition-delay: 100ms;">A glimpse into our passion for design and technology.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Project 1 -->
+                    <div class="group relative overflow-hidden rounded-2xl reveal" style="transition-delay: 200ms;">
+                        <img src="https://placehold.co/800x600/111827/f0abfc?text=Project+One" alt="Project One" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8">
+                            <h3 class="font-poppins text-3xl font-bold text-white">Project One</h3>
+                            <p class="text-neutral-300 mt-2">Web Design & Development</p>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="group relative overflow-hidden rounded-2xl reveal" style="transition-delay: 300ms;">
+                        <img src="https://placehold.co/800x600/1e1b4b/f0abfc?text=Project+Two" alt="Project Two" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-8">
+                            <h3 class="font-poppins text-3xl font-bold text-white">Project Two</h3>
+                            <p class="text-neutral-300 mt-2">Branding & UI/UX</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32">
+            <div class="container mx-auto px-6 max-w-4xl text-center">
+                 <h2 class="font-poppins text-3xl md:text-5xl font-bold text-white reveal">Let's Create Something Amazing</h2>
+                 <p class="text-lg text-neutral-400 mt-4 mb-10 reveal" style="transition-delay: 100ms;">
+                     Have a project in mind or just want to say hello? We'd love to hear from you.
+                 </p>
+                 <div class="reveal" style="transition-delay: 200ms;">
+                    <a href="mailto:hello@aura.design" class="cta-button inline-block bg-fuchsia-500 text-white font-bold py-4 px-10 rounded-full text-lg">
+                        hello@aura.design
+                    </a>
+                 </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8">
+        <div class="container mx-auto px-6 text-center text-neutral-500">
+            <p>&copy; 2025 Aura Creative Studio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

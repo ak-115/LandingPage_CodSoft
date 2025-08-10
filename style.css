@@ -1,0 +1,59 @@
+  /* Custom styles to complement Tailwind */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            color: #e5e5e5;
+        }
+        .font-poppins {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background-color: #0a0a0a;
+            background-image: radial-gradient(circle at 1px 1px, #2a2a2a 1px, transparent 0);
+            background-size: 20px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(192, 38, 211, 0.3) 0%, rgba(192, 38, 211, 0) 60%);
+            transform: translate(-50%, -50%);
+            animation: pulse-glow 8s infinite ease-in-out;
+            pointer-events: none;
+        }
+        @keyframes pulse-glow {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.3; }
+            50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.4; }
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(192, 38, 211, 0.4), 0 0 30px rgba(192, 38, 211, 0.2);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 25px rgba(192, 38, 211, 0.6), 0 0 50px rgba(192, 38, 211, 0.4);
+        }
+        .feature-card:hover .feature-icon {
+            transform: scale(1.1);
+            color: #f0abfc;
+        }
+        /* Scroll-triggered animation setup */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
